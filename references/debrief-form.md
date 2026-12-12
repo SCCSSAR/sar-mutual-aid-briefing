@@ -181,7 +181,7 @@ into those.
 | A responder knows the answers are public before submitting | **Fail** with hint text only (2026-12-11): the second-person tester missed both hints. Fixed by a required "I understand" checkbox as question 1 |
 | Consent checkbox: a responder submits with it, and it stays out of the post | **Pass** (2026-12-11), second-person run. About 4 minutes (10:04 to 10:08 in the activity log) with real typed answers in three text fields |
 | The skill finds a photo posted in the channel that day | **Pass** (2026-12-11). The only photo was posted by a different person before the debrief, so it was logged under the field day, not the responder. A responder posting photos after submitting is still untested |
-| A responder sees the photo request | **Fail** as a hint under the last question (2026-12-11): missed on desktop. Moved to the post's last line, bold, with an @mention. Whether the mention sends a notification is untested |
+| A responder sees the photo request | **Fail** as a hint under the last question (2026-12-11): missed on desktop. Moved to the post's last line, bold, with an @mention: **Pass** on desktop (2026-12-11), "seemed obvious". About 3 minutes. Whether the mention notifies someone else, and the phone view, are untested |
 | A member who is not the workflow's creator can start it | Not tested yet |
 | A Slack guest account (for example a sheriff's coordinator) can start it | Not tested yet. Guests do not need to submit, so either result is fine. Record which. |
 | A member can add the workflow to a new incident channel | Not tested yet. If only workflow managers can, the Duty Officer adds it to each mission channel. |
