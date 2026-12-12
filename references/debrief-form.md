@@ -86,7 +86,7 @@ Every answer posts as an ordinary message in the channel, where everyone in it c
 | 7 | How much of your assignment did you finish? | Radio Buttons | All of it / Most / About half / Less than half | Yes |
 | 8 | Weather compared with the brief | Radio Buttons | Colder / As briefed / Warmer | Yes |
 | 9 | Water sources to refill from | Radio Buttons | None / Some / Plenty | Yes |
-| 10 | Radio in the field | Radio Buttons | Good / Spotty or poor | Yes |
+| 10 | Radio reception in the field | Radio Buttons | Good / Spotty or poor | Yes |
 | 11 | Cell coverage in the field | Radio Buttons | None / On ridges / Most places | Yes |
 | 12 | Gear: what mattered, what you carried for nothing, what you wished you had | Paragraph | | No |
 | 13 | Road and drive: fog, ice, water, debris, closures, delays | Short answer | | No |
@@ -112,7 +112,7 @@ Ground: {Worst ground conditions}, {Snow/water depth}
 Finished: {How much of your assignment did you finish?}
 Weather vs brief: {Weather compared with the brief}
 Refill water: {Water sources to refill from}
-Radio: {Radio in the field}  |  Cell: {Cell coverage in the field}
+Radio: {Radio reception in the field}  |  Cell: {Cell coverage in the field}
 Gear: {Gear: ...}
 Road: {Road and drive: ...}
 **Next team must know:** {The one thing the next team must know}
