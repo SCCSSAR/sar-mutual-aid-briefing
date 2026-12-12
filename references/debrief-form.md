@@ -1,8 +1,8 @@
 # Mutual Aid Debrief: the Workflow Builder form
 
-**Status: built and tested by one person on one team's Slack (2026-12-11).** One phone
-run took 1:57. The second-person and guest checks are still open (see "Test results"
-below). Workflow Builder needs a paid Slack plan.
+**Status: built and tested on one team's Slack (2026-12-11), by its builder and a second
+person, and open to every member of the workspace.** Runs take about 3 to 4 minutes
+(see "Test results" below). Guest submission is not needed for now (Duty Officer, 2026-12-11), so the guest check is deferred, not open. Workflow Builder needs a paid Slack plan.
 
 ## Why a form
 
@@ -192,11 +192,11 @@ If the form ever runs over three minutes on a phone, make questions 4, 9, 10 and
 
 ## Use it on a mission
 
-1. Check the permission once. Open the workflow, select **Workflow Actions**, then **Permissions**. "Who can find and use this workflow?" is set to **Everyone internal in** the workspace (set 2026-12-11), so any member can start it from any channel, and no channel needs adding. "Also include connected, external organizations" stays unticked. "Internal" may leave out guests; the guest check is still open. The other choice, **Workflow managers, plus specific people, channels, and workspaces**, needs each incident channel added by hand, and was used only for the first tests.
+1. Check the permission once. Open the workflow, select **Workflow Actions**, then **Permissions**. "Who can find and use this workflow?" is set to **Everyone internal in** the workspace (set 2026-12-11), so any member can start it from any channel, and no channel needs adding. "Also include connected, external organizations" stays unticked. "Internal" may leave out guests, which is fine for now: guest submission is not needed. The other choice, **Workflow managers, plus specific people, channels, and workspaces**, needs each incident channel added by hand, and was used only for the first tests.
 2. Feature the workflow in that day's channel when the team says it is wrapping up or leaving Staging, not before (see "Add it to a channel"). Featuring replaces the message box for everyone in the channel, so an early feature puts the button in the way of the day's traffic. The button appearing is also the team's cue to debrief. [Duty Officer, 2026-12-11: feature it "until the team indicates they are wrapping up / leaving Staging."] If no workflow manager is free at that moment, post the workflow link in the channel instead; it posts to the same channel.
 3. In the brief's timeline, keep the line on the hard-stop row: "Liaison posts the team's debrief in Slack before you leave."
 4. The evening before each field day, post a reminder in that day's channel. Name the liaison, and say a **Submit Mission Debrief** button appears in the channel when the team starts to wrap up.
-5. The next morning, the skill reads the debrief messages and the photo replies, and adds them to `conditions-log.md` (see `references/debrief.md`, "Reading a form debrief").
+5. The same evening, the skill reads the debrief messages and the photo replies, and adds them to `conditions-log.md` (see `references/debrief.md`, "Reading a form debrief"). If they change the next day's brief, it makes a new version and a "What changed" note for the Duty Officer to post in the next day's channel.
 
 If an automation creates your incident channels, adding the workflow automatically
 belongs in that automation, not in this form. Raise it only after the form has proved

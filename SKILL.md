@@ -52,7 +52,7 @@ last debrief.
 | `references/drive-sync.md` | Where missions live on Drive; pull, push, and never overwrite. |
 | `references/writing-guide.md` | Section-by-section content rules, privacy, versions. |
 | `references/debrief.md` | When and how to ask returning teams, the v1 Slack prompt, v2 options. |
-| `references/debrief-form.md` | The Workflow Builder debrief form: questions, posted message, build steps, test results. Built and tested by one person; second-person and guest checks open. |
+| `references/debrief-form.md` | The Workflow Builder debrief form: questions, posted message, build steps, test results. Built, tested by two people, open to every member. |
 | `assets/example-mission.json` | A fictional mission in the layout of a real v2 brief. Layout only. |
 | `assets/logo-placeholder.png` | Default logo. Set `logo` in mission.json to use your team's. |
 
@@ -154,10 +154,23 @@ note. [Duty Officer, 2026-12-11: "Better for them to slightly over-prepare."]
 ### 7. Debrief each returning team
 
 Follow `references/debrief.md`. Post the prompt (or hand it to the Duty Officer to post) the
-evening before, aimed at the team liaison at the ICP debrief. The next morning, read
-the replies and photos, save them raw to `debriefs/` (and push them), add the facts to
-`conditions-log.md`, and carry anything that changes the next brief into
-`mission.json`.
+evening before, aimed at the team liaison at the ICP debrief.
+
+Processing the debrief is the Planning function for the next field day, so it runs
+**the same evening**, as soon as the liaison posts, not the next morning. The next
+team should have any new brief before they go to bed, and at the latest before they
+wake up. [Duty Officer, 2026-12-11: "the new PDF and diffs will be posted for the OPnext channel that evening, hopefully before they go to bed. but at least before they wake up."]
+
+1. Read the debrief and photos, save them raw to `debriefs/` (and push them), and add
+   the facts to `conditions-log.md`.
+2. Give the Duty Officer the action list (`references/debrief.md`, "Reading a form
+   debrief", step 7).
+3. Carry anything that changes the next brief into `mission.json`. The next brief is
+   usually already shared, so this is a new version (step 6).
+4. Draft a short **What changed since v<N>** note for the Duty Officer to post with the
+   new PDF in the next day's incident channel: one line per change, in plain words,
+   nothing that stayed the same. A reader who already read v<N> should need only this.
+5. If nothing in the debrief changes the next brief, say so. No new version, no note.
 
 ### 8. Close out
 
