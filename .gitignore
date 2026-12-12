@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*-workspace/
+
+# Mission data never belongs in this repository: it carries a subject's
+# description and member photos. Missions live in your team's shared folder.
+**/briefings/
+**/photos/
+**/debriefs/
+**/sources/
+conditions-log.md
+*.pdf
+*.jpg
+*.jpeg
+*.heic

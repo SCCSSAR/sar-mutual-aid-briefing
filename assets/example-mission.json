@@ -1,0 +1,294 @@
+{
+  "_readme": "LAYOUT TEMPLATE ONLY. A fictional mission (Example County, Granite Lake area) in the layout of a real v2 brief. Every fact and number in it (radio count, temps, wildlife, food, times, routes) is invented: replace or delete each one from the new mission's own sources. Photo files listed here are not included.",
+  "slug": "example",
+  "version": "2",
+  "issued": "Dec 11, 2026",
+  "org": "EXAMPLE COUNTY SEARCH AND RESCUE",
+  "conditions": {
+    "icp": [
+      39.0,
+      -106.0
+    ],
+    "valley": [
+      39.0,
+      -105.0
+    ],
+    "origin": [
+      39.5,
+      -105.0
+    ],
+    "hours": [
+      "0800",
+      "1200",
+      "1600"
+    ],
+    "routes": [],
+    "keywords": [
+      "fog",
+      "snow",
+      "ice",
+      "freez",
+      "wind",
+      "chain"
+    ]
+  },
+  "page1": {
+    "title": "Mutual Aid Field Briefing: Example County",
+    "subtitle": "Missing person search, Granite Lake area, Example National Forest",
+    "footer": "Prepared by [name], SAR Duty Officer, with AI assistance, from the Dec 7 and 8 team reports.",
+    "footer_right": "Questions: incident Slack channel",
+    "sections": [
+      {
+        "type": "timeline",
+        "title": "Timeline",
+        "rows": [
+          [
+            "{meet}",
+            "<b>Meet at the team building.</b>{trucks} <b>Check Truck 1's 8 team radios and spare batteries</b>: one per searcher."
+          ],
+          [
+            "{roll}",
+            "<b>Wheels roll.</b> About 4 to 4.5 hours to the ICP, plus fog time."
+          ],
+          [
+            "~0730",
+            "Arrive <b>Cedar Flat Campground ICP</b>, Forest Road 12 (39.00000, -106.00000). Look for the temporary staging sign."
+          ],
+          [
+            "0800",
+            "Briefing starts on time. Assignments follow; teams drive to their areas and hit the trail around 0900."
+          ],
+          [
+            "1600",
+            "<b>Hard stop</b> (Dec 8 had one). Back to the ICP to debrief."
+          ],
+          [
+            "~1700",
+            "Depart. No cell service until the west slope."
+          ],
+          [
+            "~2200",
+            "Back at the team building. Post <b>\"home safe\"</b> with your member number on Slack."
+          ]
+        ]
+      },
+      {
+        "type": "weather",
+        "title": "Weather in the field (5,800 to 6,300 ft)",
+        "temps": [
+          [
+            "0800 briefing",
+            "{t_brief}"
+          ],
+          [
+            "Midday",
+            "{t_mid}"
+          ],
+          [
+            "1600 hard stop",
+            "{t_stop}"
+          ],
+          [
+            "Valley town",
+            "{t_valley}"
+          ]
+        ],
+        "paragraphs": [
+          "{sky}",
+          "{snow}"
+        ],
+        "check": "<b>Check the forecast {eve} night before you pack</b>; forecasts change. weather.gov, search \"Granite Lake\".",
+        "source": "Source: NWS forecast for the ICP, issued Dec 11."
+      },
+      {
+        "type": "bullets",
+        "title": "The drive: 4 to 4.5 hours up, 5 back",
+        "items": [
+          "{fog}, from the valley floor to about 2,500 ft on the mountain highway. Use low beams.",
+          "<b>Cold plus fog means black ice.</b> It's {arrive_temp} at the ICP when you arrive. Expect ice on shaded curves, bridges, and the ICP lot, even where the road looks dry. Slow before curves; never brake in them.",
+          "<b>Two trucks? Caravan.</b> More than 5 searchers means two trucks. Stay in sight, regroup at stops, and leave the ICP together.",
+          "<b>Truck 1 is the primary truck.</b> It carries the radios, tire inflator, and jump starter. Fuel card in each glove box. No chains, and none needed: no chain controls on the route (state DOT, Dec 11).",
+          "<b>Rotate drivers.</b> The Dec 8 team's \"ETA 8:45pm\" became 10:03pm. Nobody drives home tired, and the front passenger stays awake."
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "Conditions, Dec 7 and 8 (photos: page 2)",
+        "items": [
+          "<b>Old burn scar.</b> Deadfall everywhere, standing burned snags, and dense manzanita and deer brush regrowth. Much of the travel is walking ON the brush, or on snow on top of the brush. One team logged 3.5 hours of bushwhacking.",
+          "<b>Steep, with granite boulder fields.</b> Test every step. Trekking poles help with balance and for probing under brush.",
+          "Assignments sit close to the highway, so bailing out to the road is easy. <b>If the footing feels wrong, say so and bail.</b>",
+          "Ravines are dry. There is no water source in the field.",
+          "Lots of animal tracks, including bear and mountain lion. Stay with your team."
+        ]
+      },
+      {
+        "type": "pack",
+        "title": "What to wear, pack, and leave home",
+        "width": "full",
+        "columns": [
+          [
+            {
+              "title": "Wear",
+              "items": [
+                "<b>Team shirt or hoody</b> over long underwear (top and bottom). The Dec 7 and 8 teams rated it highly. Think layers.",
+                "Team pants",
+                "<b>Waterproof boots</b> with ankle support",
+                "<b>Gaiters</b> (snow and brush both soak you)",
+                "Beanie and a sun hat; work gloves for brush, warm gloves for the cold"
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Day pack",
+              "items": [
+                "<b>ALL your water, 3 L or more.</b> The campground is closed for winter and the ICP has none.",
+                "Fleece and puffy jacket (on at briefing, likely off once you're moving)",
+                "Trekking poles",
+                "Sunglasses and sunscreen (snow glare)",
+                "Headlamp: it's dark at both ends of the day",
+                "10 essentials, first aid, extra socks, snacks"
+              ]
+            }
+          ],
+          [
+            {
+              "title": "Leave at home",
+              "style": "no",
+              "items": [
+                "Microspikes, snowshoes, crampons. Yaktrax help on the icy ICP lot.",
+                "Cotton: once wet, it stays cold"
+              ]
+            },
+            {
+              "title": "Vehicle bag",
+              "items": [
+                "<b>Yes, a full change of clothes</b>: dry socks, base layer, pants, shoes",
+                "Your 24-hour pack, for an emergency",
+                "Trash bag for wet gear; phone charger",
+                "<b>Dinner for the drive.</b> None is served."
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "width": "full",
+        "blocks": [
+          {
+            "label": "FIRST SEARCH, OR FIRST MUTUAL AID SEARCH?",
+            "text": "{team} <b>Food:</b> fruit, bars, and coffee at the ICP; sandwich lunches delivered to the field. <b>Radio:</b> the mutual aid channel was primary last week; confirm at briefing. <b>Sleep:</b> you're up around {wake}; get to bed early the night before. <b>Check in</b> on Slack when you roll, arrive, leave, and get home. <b>Subject:</b> [age]-year-old [woman/man], [height], [weight], [hair], [eyes], missing since [date]. <b>Map:</b> The host county hands out the CalTopo map on scene. <b>Download offline map layers</b> (Forest Service and topo) around the ICP, 39.00000, -106.00000, before you lose coverage; the ICP's Starlink is spotty. <b>No cell service in the field</b>, maybe a bar on west-facing ridges."
+          },
+          {
+            "label": "TYPE 1 (TECHNICAL RESCUE) MEMBERS:",
+            "text": "the IC may pull you onto a team with other counties' Type 1 members. Bring your Type 1 personal gear if you choose. The team's technical rescue kit is Type 1 only, not standard team gear, and optional."
+          }
+        ]
+      }
+    ]
+  },
+  "photo_page": {
+    "title": "What the Field Looked Like",
+    "subtitle": "Page 2, optional to print. Example County mutual aid, Granite Lake area.",
+    "banner_label": "CONDITIONS CHANGE",
+    "banner": "These photos are from Dec 7 and 8. Snow levels shift daily, and your assignment may cover different ground. Use them to picture the work, not to plan a route.",
+    "footer": "Photos shared in Slack by [Name] and [Name] ([date]) and [Name] ([date]).",
+    "photos": [
+      {
+        "file": "01-icp-sign.jpg",
+        "caption": "The campground sign is bagged and reads CLOSED. Look for the temporary staging sign instead.",
+        "date": "Dec 7"
+      },
+      {
+        "file": "02-icp-lot.jpg",
+        "caption": "The ICP lot: packed, icy snow. Truck 1 struggled for traction here.",
+        "date": "Dec 7"
+      },
+      {
+        "file": "03-campground.jpg",
+        "caption": "Shaded campground ground held snow while sunny patches melted out.",
+        "date": "Dec 8"
+      },
+      {
+        "file": "04-burn-scar.jpg",
+        "caption": "Burn scar: burned snags over manzanita and deer brush. Note the searcher at bottom left for scale.",
+        "date": "Dec 7"
+      },
+      {
+        "file": "05-snow-slope.jpg",
+        "caption": "North-facing slope: full snow cover over brush. Find the searcher in orange.",
+        "date": "Dec 7"
+      },
+      {
+        "file": "06-granite.jpg",
+        "caption": "Granite boulders, a searcher on top for scale. Brush and snow hide the gaps between them.",
+        "date": "Dec 7"
+      },
+      {
+        "file": "07-deadfall.jpg",
+        "caption": "Deadfall across the slope. Expect to step over or around logs all day.",
+        "date": "Dec 8"
+      },
+      {
+        "file": "08-manzanita.jpg",
+        "caption": "Manzanita and low brush, with snow lingering in the shade beyond.",
+        "date": "Dec 8"
+      },
+      {
+        "file": "09-snow-on-brush.jpg",
+        "caption": "Snow on top of brush: you can't see what your foot lands on.",
+        "date": "Dec 8"
+      }
+    ]
+  },
+  "days": [
+    {
+      "slug": "saturday",
+      "day": "Saturday",
+      "date": "December 12, 2026",
+      "bluf": "<b>Strenuous, slow, off-trail work, in colder weather than last week.</b> Expect about 7 hours of steep bushwhacking through a burn scar: deadfall, dense manzanita, and snow on top of the brush. The Dec 8 team finished a small area quickly, then half of a much larger one by 1600. Saturday tops out at <b>36&deg;F</b>, with <b>30&deg;F at the 0800 briefing</b>, so the snow stays firm and crunchy. You'll sweat moving and chill fast when stopped. Pack for a <b>19-hour day</b>.",
+      "vars": {
+        "eve": "Friday",
+        "meet": "0245",
+        "roll": "0300",
+        "wake": "0200",
+        "arrive_temp": "30&deg;F",
+        "fog": "<b>Dense valley fog is forecast Saturday morning</b>",
+        "team": "<b>[Liaison] is our team liaison for this event.</b> [Liaison] and [Member] are lodging at staging Saturday night. If this is a first search or a first mutual aid search: <b>stay together as one ECSAR team or paired</b> unless IC needs otherwise.",
+        "trucks": "",
+        "sky": "Mostly sunny, calm, 0% chance of precipitation. Sun on snow means glare.",
+        "snow": "<b>No new snow forecast, but expect snow underfoot.</b> 4 to 6 in. remains on north-facing slopes; south faces were mostly clear. The field has crunchy snow, not ice. <b>The ice is on pavement:</b> the ICP lot and shaded stretches of road.",
+        "t_brief": "30&deg;F",
+        "t_mid": "36&deg;F",
+        "t_stop": "34&deg;F",
+        "t_valley": "47&deg;F"
+      },
+      "iso_date": "2026-12-12"
+    },
+    {
+      "slug": "sunday",
+      "day": "Sunday",
+      "date": "December 13, 2026",
+      "bluf": "<b>Strenuous, slow, off-trail work, with a cold start.</b> Expect about 7 hours of steep bushwhacking through a burn scar: deadfall, dense manzanita, and snow on top of the brush. The Dec 8 team finished a small area quickly, then half of a much larger one by 1600. It is <b>33&deg;F at the 0800 briefing</b>, warming to about <b>42&deg;F</b> by midday, so the snow starts crunchy and turns to slush on sunny slopes. You'll sweat moving and chill fast when stopped. Pack for a <b>19-hour day</b>.",
+      "vars": {
+        "eve": "Saturday",
+        "meet": "0245",
+        "roll": "0300",
+        "wake": "0200",
+        "arrive_temp": "31&deg;F",
+        "fog": "<b>Valley fog may return Sunday morning</b>",
+        "team": "<b>[Liaison] is our team liaison for this event.</b> [Liaison] and [Member] are lodging at staging Saturday night and meet you at the ICP. If this is a first search or a first mutual aid search: <b>stay together as one ECSAR team or paired</b> unless IC needs otherwise.",
+        "trucks": " <span class=\"hl\">Take both trucks: Truck 1 and Truck 2.</span> [Liaison] and [Member] ride home with you.",
+        "sky": "Sunny, wind under 5 mph, 0% chance of precipitation. Sun on snow means glare.",
+        "snow": "<b>No new snow forecast, but expect snow underfoot.</b> 4 to 6 in. remains on north-facing slopes; south faces were mostly clear. After a 28&deg;F night it's crunchy until about 1000, then slush on top of brush. <b>Waterproof boots and gaiters are not optional.</b>",
+        "t_brief": "33&deg;F",
+        "t_mid": "42&deg;F",
+        "t_stop": "40&deg;F",
+        "t_valley": "51&deg;F"
+      },
+      "iso_date": "2026-12-13"
+    }
+  ]
+}
