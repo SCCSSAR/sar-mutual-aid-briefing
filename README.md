@@ -8,14 +8,14 @@ debrief, so the next day's brief is better than the last.
 
 **The SAR Duty Officer stays in charge.** The skill drafts and checks. It never posts to
 Slack, never shares a brief, never guesses who is the team liaison, and never decides who
-goes where.
+goes where. The Duty Officer reviews, applies judgement and approves the brief.
 
 - **Duty Officers:** start with [ADMIN-GUIDE.md](ADMIN-GUIDE.md).
 - **Claude:** [SKILL.md](SKILL.md) is the entry point.
 
 On its first real mission, a multi-day mutual aid search in December 2026, a fresh run
 built a usable day's brief from an empty folder in about 6 minutes. The review is
-where the Duty Officer's time goes, and it is the part that matters.
+where the Duty Officer's time goes, applying their judgement and expertise.
 
 ## What it needs
 
@@ -93,11 +93,11 @@ Decisions a person made, not the model:
 
 - Lead the brief with conditions and exertion, then the day's numbers.
 - A person fact (the liaison, trucks, lodging) is asked for, never inferred.
-- A softer forecast than the brief is not news: no new version, no Slack note.
+- A softer forecast that was updated after the brief is not news: no new version, no Slack note.
   Over-prepared beats a stream of corrections that may reverse.
-- Cut context the reader can't act on: keep the fact, drop the story.
-- More than 5 searchers means two trucks, driven as a caravan.
-- Versions are whole numbers, and a shared brief is never overwritten.
+- Cut context the reader can't act on: keep the fact, drop the throat-clearing and story-telling.
+- A SAR vehicle only holds 4 searchers. Five or more means two trucks, driven as a caravan.
+- Doc versions are whole numbers, and a shared brief is never overwritten.
 - The debrief happens at the ICP before the drive home, not at home after a 19-hour day.
 - Briefs go out as files only, and the subject's name is never recorded.
 - BSD-3-Clause, with no copyleft dependencies.
@@ -107,7 +107,8 @@ the page background as content, and it passed text that had slid under the foote
 which is the failure the check exists to catch. Testing found both. A draft also told
 Saturday's team that two members would meet them at the ICP when those members were
 riding up with them; the Duty Officer caught it, and checking each day's line against
-that day's roster became a rule.
+that day's roster became a rule. There will be other issues, we'll improve this as we go. 
+If you find areas for improvement, please let us know so we all improve.
 
 ## License
 
