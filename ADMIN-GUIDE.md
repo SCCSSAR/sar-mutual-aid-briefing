@@ -8,7 +8,7 @@ When your team sends searchers to another county's search, each day's team gets 
 brief: what the ground is like, what the earlier teams found, the forecast at the ICP,
 the drive, and what to pack. The skill drafts that brief from the incident Slack
 channels, the National Weather Service and, in California, Caltrans. **The SAR Duty Officer reviews it,
-decides, and shares it.** Then the returning team's debrief feeds the next day's brief.
+decides, and shares it.** That evening, the returning team's debrief feeds the next day's brief.
 
 The skill drafts and checks. It never posts to Slack, never shares a brief, and never
 decides who goes where. Those stay with the Duty Officer.
@@ -158,18 +158,27 @@ get a new version or a Slack note. The brief errs on the cautious side on purpos
 forecast can flip back, and an update for a softer call is noise. Update only for a new
 hazard or a change that leaves the team under-prepared.
 
-### After each field day
+### The evening of each field day
 
-1. Ask Claude to collect the debrief for the day.
-2. Review the new entries in `conditions-log.md`.
+Processing the debrief is the Planning function for the next field day. Do it the
+same evening, not the next morning. The next team should have any new brief before
+they go to bed, and at the latest before they wake up.
+
+1. When the liaison posts the debrief, ask Claude to collect it.
+2. Read the action list Claude gives you. Pass anything for Logistics or the IC to them.
+3. Review the new entries in `conditions-log.md`.
+4. If Claude says the debrief changes the next day's brief, review the new version.
+5. Post the new PDF in the next day's incident channel, with Claude's **What changed** note.
+6. Tell Claude that you shared it.
+
+If the debrief changes nothing in the next brief, Claude says so. Post nothing.
 
 Claude reads the replies and photos, saves them to `debriefs/`, and adds the facts to
 `conditions-log.md` with a source on each line.
 
-The debrief prompt and its timing are in `references/debrief.md`. A Workflow Builder
-form that makes the debrief faster for a tired liaison is in
-`references/debrief-form.md`. It is built and passed a first phone test (1:57). Have a
-second person and any guest accounts try it before you open it to the whole team.
+The debrief prompt and its timing are in `references/debrief.md`. The Workflow Builder
+form the liaison uses is in `references/debrief-form.md`. It is open to every member
+of the workspace. Guests may be left out, which is fine for now.
 
 ### Close out
 
