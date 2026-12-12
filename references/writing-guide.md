@@ -77,8 +77,8 @@ Real times beat the router in both directions: the Dec 8 team's "ETA 8:45pm" bec
 Standard bullets, kept short:
 - Fog: where it starts and ends, from searcher reports and the forecaster discussion.
 - Black ice: the ICP temp at arrival; shaded curves, bridges, the ICP lot.
-- **Caravan rule: more than 5 searchers means two trucks.** Stay in sight, regroup,
-  leave the ICP together. [Duty Officer, 12-09]
+- **Caravan rule: a truck holds 4 searchers, so 5 or more means two trucks.** Stay in
+  sight, regroup, leave the ICP together. [Duty Officer, 12-09; seat count 12-11]
 - The truck: what's aboard (radios, inflator, jump starter), fuel card in each glove
   box, chains and chain controls with source and date. Keep it to what the reader
   uses; "normally the UAS team's truck, newer, excellent lights" was cut. [v2]

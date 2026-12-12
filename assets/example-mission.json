@@ -106,7 +106,7 @@
         "items": [
           "{fog}, from the valley floor to about 2,500 ft on the mountain highway. Use low beams.",
           "<b>Cold plus fog means black ice.</b> It's {arrive_temp} at the ICP when you arrive. Expect ice on shaded curves, bridges, and the ICP lot, even where the road looks dry. Slow before curves; never brake in them.",
-          "<b>Two trucks? Caravan.</b> More than 5 searchers means two trucks. Stay in sight, regroup at stops, and leave the ICP together.",
+          "<b>Two trucks? Caravan.</b> A truck holds 4 searchers, so 5 or more means two trucks. Stay in sight, regroup at stops, and leave the ICP together.",
           "<b>Truck 1 is the primary truck.</b> It carries the radios, tire inflator, and jump starter. Fuel card in each glove box. No chains, and none needed: no chain controls on the route (state DOT, Dec 11).",
           "<b>Rotate drivers.</b> The Dec 8 team's \"ETA 8:45pm\" became 10:03pm. Nobody drives home tired, and the front passenger stays awake."
         ]
