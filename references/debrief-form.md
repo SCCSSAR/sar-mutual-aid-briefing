@@ -17,11 +17,12 @@ One required text box stays: **the one thing the next team must know.** That's w
 the best intel came from on earlier mutual aid searches, and no dropdown captures it.
 
 Photos go in the channel, not the form. The skill already reads photos from the whole
-incident channel, so the form only has to remind the liaison before they submit:
-question 13's hint asks for 2 or 3. A hint holds at most 125 characters. A File upload question was left out on purpose
-(2026-12-11). It adds a question, and nobody has checked how an uploaded photo shows
-up in the posted message. The solo test found the reason for the hint: the only photo
-prompt was the post's last line, which the liaison sees after they submit.
+incident channel, so the post only has to ask for them. Its last line does: **Photos:**
+in bold, then an @mention of the liaison, asking for 2 or 3 now. That reaches them right
+after they submit, in the channel where the photos go. A hint under question 14 asked
+first, and the second-person test (2026-12-11) showed nobody reads hint text. A File
+upload question was left out on purpose: it adds a question, and nobody has checked how
+an uploaded photo shows up in the posted message.
 
 ## Where it posts
 
@@ -40,41 +41,56 @@ there instead (not tested). Post the link only inside the incident channel.
 
 ## Add it to a channel
 
-Do this in each new incident channel. You must be able to use the workflow yourself.
+Do this in each new incident channel. The liaison gets a **Submit Mission Debrief**
+button in place of the message box, so they never need a link.
+
+The channel's **Workflows** tab is easy to misread. It has two lists, and a workflow
+in either list shows as the same card with a play button. Only the **featured** list
+puts the button next to the message box. A **bookmarked** workflow looks the same on
+the tab and does nothing for the liaison.
+
+Before you start, make sure the channel can use the workflow (see "Use it on a
+mission", step 1).
 
 1. Open the incident channel.
 2. Select the **Workflows** tab at the top of the channel.
-3. Select **Feature workflow**.
-4. Search for **Submit Mission Debrief** and select it.
-5. Select **Feature**.
-6. If Slack says "Not everyone in this channel can find and use this workflow", the permission is still too narrow. Select **Skip** only in a test channel. In a real incident channel, widen the permission first (see "Use it on a mission", step 1).
-7. Select the **Messages** tab. Confirm that the **Submit Mission Debrief** button shows in place of the message box.
+3. Do not select the play button on any card. It starts a debrief, and a debrief you submit posts to the channel for everyone to read.
+4. Find **Submit Mission Debrief** on the tab.
+   - If it is under **Featured workflows**, go to step 7.
+   - If it is under **Bookmarked workflows**, select **⋮** on its card, then **Feature workflow**. Go to step 6.
+   - If it is not on the tab, select **Feature Workflow**. Search for **Submit Mission Debrief** and select it. Select **Feature**.
+5. If Slack says "Not everyone in this channel can find and use this workflow", do not select **Skip**. Select **Cancel**, add the channel to the workflow's permission, and start again. Select **Skip** only in a test channel.
+6. Confirm that **Submit Mission Debrief** now shows under **Featured workflows**.
+7. Select the **Messages** tab. Confirm that two buttons show in place of the message box: **Submit Mission Debrief** and **Send a Message**.
 
-The picker lists only workflows that are not already featured in that channel.
+If step 7 shows a normal message box, the workflow is not featured. Go back to step 2.
+
+The Feature Workflow search lists only workflows that are not already featured in that channel.
 
 ## The form
 
 Title: **Mutual Aid Debrief**. The workflow itself is named **Submit Mission Debrief**, because the featured button shows the workflow's name. Workflow Builder's form step has no description field;
 the workflow's own description (on the start card) carries it instead:
-*Answers post to this channel for everyone to read. 13 taps, about 3 minutes.*
+*Answers post to this channel for everyone to read. 14 taps, about 3 minutes.*
 
-Every answer posts as an ordinary message in the channel, where everyone in it can read it, guests included. The start card and question 1's hint both say so, so a responder knows before they type.
+Every answer posts as an ordinary message in the channel, where everyone in it can read it, guests included. The start card says so, and question 1 is a required "I understand" checkbox, so a responder cannot submit without reading it. Hint text alone was not enough: in the second-person test the responder missed two hints and only learned from the post that everyone could read it.
 
 | # | Question (as shown) | Type | Choices | Required |
 |---|---|---|---|---|
-| 1 | Your team or assignment | Short answer, hint "For example: Team 3, Division B. Everything you enter posts to this channel for everyone to read." | | No |
-| 2 | Toughest terrain you hit | Dropdown | Trail / Open cross-country / Brush / Thick brush or deadfall / Boulders or rock | Yes |
-| 3 | Steepness | Radio Buttons | Gentle / Moderate / Steep (Type 1) | Yes |
-| 4 | Worst ground conditions | Dropdown | Dry / Muddy / Water / Patchy snow / Crunchy snow / Slush / Icy / Postholing | Yes |
-| 5 | Snow/water depth | Dropdown | None / Under 2 in. / 2 to 6 in. / 6 to 12 in. / Over 12 in. | Yes |
-| 6 | How much of your assignment did you finish? | Radio Buttons | All of it / Most / About half / Less than half | Yes |
-| 7 | Weather compared with the brief | Radio Buttons | Colder / As briefed / Warmer | Yes |
-| 8 | Water sources to refill from | Radio Buttons | None / Some / Plenty | Yes |
-| 9 | Radio in the field | Radio Buttons | Good / Spotty or poor | Yes |
-| 10 | Cell coverage in the field | Radio Buttons | None / On ridges / Most places | Yes |
-| 11 | Gear: what mattered, what you carried for nothing, what you wished you had | Paragraph | | No |
-| 12 | Road and drive: fog, ice, water, debris, closures, delays | Short answer | | No |
-| 13 | The one thing the next team must know | Paragraph, hint "What do you wish you had known before going out? After you submit, post 2 or 3 photos here, with a person for scale." | | Yes |
+| 1 | Your answers post to this channel, and everyone in it can read them. | Checkboxes | I understand | Yes |
+| 2 | Your team or assignment | Short answer, hint "For example: Team 3, Division B." | | No |
+| 3 | Toughest terrain you hit | Dropdown | Trail / Open cross-country / Brush / Thick brush or deadfall / Boulders or rock | Yes |
+| 4 | Steepness | Radio Buttons | Gentle / Moderate / Steep (Type 1) | Yes |
+| 5 | Worst ground conditions | Dropdown | Dry / Muddy / Water / Patchy snow / Crunchy snow / Slush / Icy / Postholing | Yes |
+| 6 | Snow/water depth | Dropdown | None / Under 2 in. / 2 to 6 in. / 6 to 12 in. / Over 12 in. | Yes |
+| 7 | How much of your assignment did you finish? | Radio Buttons | All of it / Most / About half / Less than half | Yes |
+| 8 | Weather compared with the brief | Radio Buttons | Colder / As briefed / Warmer | Yes |
+| 9 | Water sources to refill from | Radio Buttons | None / Some / Plenty | Yes |
+| 10 | Radio reception in the field | Radio Buttons | Good / Spotty or poor | Yes |
+| 11 | Cell coverage in the field | Radio Buttons | None / On ridges / Most places | Yes |
+| 12 | Gear: what mattered, what you carried for nothing, what you wished you had | Paragraph | | No |
+| 13 | Road and drive: fog, ice, water, debris, closures, delays | Short answer | | No |
+| 14 | The one thing the next team must know | Paragraph, hint "What do you wish you had known before going out?" | | Yes |
 
 Use **Radio Buttons** for every one-pick question. Workflow Builder's "Multiple choice"
 type lets a person pick more than one, and "Steep, Gentle" helps nobody.
@@ -85,8 +101,9 @@ Slack check-ins, and the skill reads them there.
 ## The message it posts
 
 Posted to the channel where the workflow was started. Each `{…}` is a form answer,
-inserted with Workflow Builder's **Insert a variable** link. The two **bold** labels
-are bold set in the editor, not asterisks.
+inserted with Workflow Builder's **Insert a variable** link. The three **bold** labels
+are bold set in the editor, not asterisks. To bold a label, type it, select it, then
+press Cmd+B (Ctrl+B on Windows); toggling bold before you type does not stick.
 
 ```
 **Mutual Aid Debrief** from {Person who used this workflow}, {Your team or assignment}
@@ -95,11 +112,11 @@ Ground: {Worst ground conditions}, {Snow/water depth}
 Finished: {How much of your assignment did you finish?}
 Weather vs brief: {Weather compared with the brief}
 Refill water: {Water sources to refill from}
-Radio: {Radio in the field}  |  Cell: {Cell coverage in the field}
+Radio: {Radio reception in the field}  |  Cell: {Cell coverage in the field}
 Gear: {Gear: ...}
 Road: {Road and drive: ...}
 **Next team must know:** {The one thing the next team must know}
-Photos: post 2 or 3 in this channel. Put a person in the frame for scale, and say which slope or area.
+**Photos:** {Person who used this workflow}, post 2 or 3 here now. Put a person in the frame for scale, and say which slope or area.
 ```
 
 The fixed labels ("Terrain:", "Ground:", "Radio:", "Next team must know:") are what the skill reads,
@@ -113,8 +130,8 @@ Read through the Slack connector, the bold labels come back wrapped in `*…*`.
 3. Select **From a link in Slack** as the trigger.
 4. Add the step **Collect info in a form**.
 5. Enter the form title from the section above.
-6. Add questions 1 to 13 from the table, in that order. For each question, set the type, the choices and the required setting. Press Enter in a choice field to add the next choice. "Make this required" is ticked by default, so untick it for questions 1, 11 and 12.
-7. Select **Preview form**. Confirm the 13 questions, their types and their required settings.
+6. Add questions 1 to 14 from the table, in that order. For each question, set the type, the choices and the required setting. Press Enter in a choice field to add the next choice. "Make this required" is ticked by default, so untick it for questions 2, 12 and 13.
+7. Select **Preview form**. Confirm the 14 questions, their types and their required settings.
 8. Save the form step. Do not pick the suggested List, Google Sheets or Channel Message step.
 9. Select **Add Step**, then **Send a message to a channel**.
 10. Set the channel to **Channel where the workflow was used**.
@@ -160,17 +177,25 @@ into those.
 | The skill reads the posts into `conditions-log.md` | **Pass**, dry run on the test posts (2026-12-11) |
 | End to end, one person: feature it from the doc steps, submit on a phone, process into a test mission folder | **Pass** (2026-12-11). About 3 minutes on the phone with the 13-question form (9:08 to 9:11 in the activity log). No photo came through the thread |
 | Renaming the workflow changes the channel button at once, with no republish | **Pass** (2026-12-11). Posts made before the rename keep the old sender name |
+| A non-manager submits it in a channel on the permission list | **Pass** (2026-12-11). About 2 minutes. Found the button from a one-line pointer. Posted no photo, and did not mark the post as a test |
+| A responder knows the answers are public before submitting | **Fail** with hint text only (2026-12-11): the second-person tester missed both hints. Fixed by a required "I understand" checkbox as question 1 |
+| Consent checkbox: a responder submits with it, and it stays out of the post | **Pass** (2026-12-11), second-person run. About 4 minutes (10:04 to 10:08 in the activity log) with real typed answers in three text fields |
+| The skill finds a photo posted in the channel that day | **Pass** (2026-12-11). The only photo was posted by a different person before the debrief, so it was logged under the field day, not the responder. A responder posting photos after submitting is still untested |
+| A responder sees the photo request | **Fail** as a hint under the last question (2026-12-11): missed on desktop. Moved to the post's last line, bold, with an @mention: **Pass** on desktop (2026-12-11), "seemed obvious". About 3 minutes. Whether the mention notifies someone else, and the phone view, are untested |
 | A member who is not the workflow's creator can start it | Not tested yet |
 | A Slack guest account (for example a sheriff's coordinator) can start it | Not tested yet. Guests do not need to submit, so either result is fine. Record which. |
 | A member can add the workflow to a new incident channel | Not tested yet. If only workflow managers can, the Duty Officer adds it to each mission channel. |
 
 To time a run, open the workflow, select **Workflow Actions**, then **Activity log**, and open the run. It shows when the run started and when it posted, to the minute.
 
-If the form ever runs over three minutes on a phone, make questions 3, 8, 9 and 10 optional.
+If the form ever runs over three minutes on a phone, make questions 4, 9, 10 and 11 optional.
 
 ## Use it on a mission
 
-1. Widen the permission to everyone in the workspace (one time, after the open checks pass).
+1. Widen the permission. Open the workflow, select **Workflow Actions**, then **Permissions**. Under "Who can find and use this workflow?" there are two choices:
+   - **Workflow managers, plus specific people, channels, and workspaces.** Add each incident channel. Everyone in that channel can then use the form. Use this until the open checks pass (first used 2026-12-11, for a Sunday mission channel).
+   - **Everyone internal in** the workspace, one time, after the open checks pass. "Internal" may leave out guests, which the guest check will settle.
+   Leave "Also include connected, external organizations" unticked.
 2. When you create each incident channel for the mission, feature the workflow in it (see "Add it to a channel").
 3. In the brief's timeline, keep the line on the hard-stop row: "Liaison posts the team's debrief in Slack before you leave."
 4. The evening before each field day, post a reminder in that day's channel. Name the liaison, and say to start the debrief from the button in that channel.
