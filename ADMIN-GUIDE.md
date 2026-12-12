@@ -142,10 +142,16 @@ PDF is never overwritten. Versions are whole numbers only.
 1. Ask Claude to refresh the conditions for the next day.
 2. Read what Claude reports.
 3. If the forecast now leaves the team under-prepared, ask for a new version.
-4. Feature the debrief form in that day's incident channel. The steps are in `references/debrief-form.md`, under "Add it to a channel".
-5. Post a reminder in that channel. Name the liaison, and say to start the debrief from the **Submit Mission Debrief** button, then post 2 or 3 photos in the channel.
+4. Post a reminder in that day's incident channel. Name the liaison, and say a **Submit Mission Debrief** button appears in the channel when the team starts to wrap up. They select it, answer, then post 2 or 3 photos in the channel.
 
 If the form is not set up, post the text prompt from `references/debrief.md` instead, and name the liaison in it.
+
+### When the team wraps up
+
+1. Wait until the team says it is wrapping up or leaving Staging.
+2. Feature the debrief form in that day's incident channel. The steps are in `references/debrief-form.md`, under "Add it to a channel".
+
+Do not feature it earlier. A featured form replaces the message box for everyone in the channel for the whole day. If you cannot reach a computer at wrap-up, post the workflow link in the channel instead.
 
 **A softer forecast is not news.** Less fog or a degree warmer than the brief does not
 get a new version or a Slack note. The brief errs on the cautious side on purpose, the
