@@ -137,11 +137,12 @@ Read through the Slack connector, the bold labels come back wrapped in `*…*`.
 10. Set the channel to **Channel where the workflow was used**.
 11. Delete all of the pre-filled message text. Slack fills the box with every question and answer. Use real key presses (select all, then Delete), and confirm the box is empty.
 12. Type the message from the section above. Insert each `{…}` with **Insert a variable**.
-13. Select the two bold labels and press Cmd+B. Do not type asterisks: Workflow Builder posts them as literal characters.
+13. Select the three bold labels and press Cmd+B. Do not type asterisks: Workflow Builder posts them as literal characters.
     To add a label in front of an answer that starts a line, place the cursor at the end of the line above. Press Enter, type the label, then press Delete to join the two lines. The editor moves a cursor at the start of a line to after the answer.
 14. Save the step. Read the saved step on the canvas. Confirm that no pre-filled text came back.
 15. Select the workflow name at the top. Set the name to **Submit Mission Debrief** and the description from the section above. The description has an 80-character limit.
     The name is the label on the channel button and the sender name on each post.
+   Select **Upload** and choose `assets/debrief-form-icon.png` (a green clipboard), then **Save** on the crop. Slack takes only an uploaded JPEG, PNG or GIF here, not an emoji. The icon shows on the Workflows tab and beside each post, so it has to read at avatar size. The change applies at once, with no republish.
 16. Select **Finish Up**.
 17. Under "Who can find and use this workflow?", select **Workflow managers only** for testing.
 18. Select **Publish**.
