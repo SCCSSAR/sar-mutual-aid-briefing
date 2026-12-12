@@ -16,9 +16,12 @@ so the same form works on a summer wilderness search.
 One required text box stays: **the one thing the next team must know.** That's where
 the best intel came from on earlier mutual aid searches, and no dropdown captures it.
 
-Photos stay in the thread. Slack does have a File upload question type, but nobody
-has checked how an uploaded photo shows up in the posted message, and a thread reply
-already works on every phone. Revisit after a real mission.
+Photos go in the channel, not the form. The skill already reads photos from the whole
+incident channel, so the form only has to remind the liaison before they submit:
+question 13's hint asks for 2 or 3. A hint holds at most 125 characters. A File upload question was left out on purpose
+(2026-12-11). It adds a question, and nobody has checked how an uploaded photo shows
+up in the posted message. The solo test found the reason for the hint: the only photo
+prompt was the post's last line, which the liaison sees after they submit.
 
 ## Where it posts
 
@@ -27,7 +30,7 @@ started**. Two ways to start it from inside the day's incident channel both post
 that channel (tested 2026-12-11):
 
 - **The featured button.** Featuring the workflow replaces the message box with two
-  buttons: **Mutual Aid Debrief** and **Send a Message**. This is the one to point
+  buttons: **Submit Mission Debrief** and **Send a Message**. This is the one to point
   the liaison at.
 - **The workflow link, posted as a message in the channel.** The link shows no start
   card. Tapping it opens a Workflow panel; then select **Start Workflow**.
@@ -42,22 +45,24 @@ Do this in each new incident channel. You must be able to use the workflow yours
 1. Open the incident channel.
 2. Select the **Workflows** tab at the top of the channel.
 3. Select **Feature workflow**.
-4. Search for **Mutual Aid Debrief** and select it.
+4. Search for **Submit Mission Debrief** and select it.
 5. Select **Feature**.
 6. If Slack says "Not everyone in this channel can find and use this workflow", the permission is still too narrow. Select **Skip** only in a test channel. In a real incident channel, widen the permission first (see "Use it on a mission", step 1).
-7. Select the **Messages** tab. Confirm that the **Mutual Aid Debrief** button shows in place of the message box.
+7. Select the **Messages** tab. Confirm that the **Submit Mission Debrief** button shows in place of the message box.
 
 The picker lists only workflows that are not already featured in that channel.
 
 ## The form
 
-Title: **Mutual Aid Debrief**. Workflow Builder's form step has no description field;
+Title: **Mutual Aid Debrief**. The workflow itself is named **Submit Mission Debrief**, because the featured button shows the workflow's name. Workflow Builder's form step has no description field;
 the workflow's own description (on the start card) carries it instead:
-*Tell the next team what the field was really like. 13 taps, about 3 minutes.*
+*Answers post to this channel for everyone to read. 13 taps, about 3 minutes.*
+
+Every answer posts as an ordinary message in the channel, where everyone in it can read it, guests included. The start card and question 1's hint both say so, so a responder knows before they type.
 
 | # | Question (as shown) | Type | Choices | Required |
 |---|---|---|---|---|
-| 1 | Your team or assignment | Short answer, hint "For example: Team 3, Division B" | | No |
+| 1 | Your team or assignment | Short answer, hint "For example: Team 3, Division B. Everything you enter posts to this channel for everyone to read." | | No |
 | 2 | Toughest terrain you hit | Dropdown | Trail / Open cross-country / Brush / Thick brush or deadfall / Boulders or rock | Yes |
 | 3 | Steepness | Radio Buttons | Gentle / Moderate / Steep (Type 1) | Yes |
 | 4 | Worst ground conditions | Dropdown | Dry / Muddy / Water / Patchy snow / Crunchy snow / Slush / Icy / Postholing | Yes |
@@ -69,7 +74,7 @@ the workflow's own description (on the start card) carries it instead:
 | 10 | Cell coverage in the field | Radio Buttons | None / On ridges / Most places | Yes |
 | 11 | Gear: what mattered, what you carried for nothing, what you wished you had | Paragraph | | No |
 | 12 | Road and drive: fog, ice, water, debris, closures, delays | Short answer | | No |
-| 13 | The one thing the next team must know | Paragraph | | Yes |
+| 13 | The one thing the next team must know | Paragraph, hint "What do you wish you had known before going out? After you submit, post 2 or 3 photos here, with a person for scale." | | Yes |
 
 Use **Radio Buttons** for every one-pick question. Workflow Builder's "Multiple choice"
 type lets a person pick more than one, and "Steep, Gentle" helps nobody.
@@ -94,7 +99,7 @@ Radio: {Radio in the field}  |  Cell: {Cell coverage in the field}
 Gear: {Gear: ...}
 Road: {Road and drive: ...}
 **Next team must know:** {The one thing the next team must know}
-Photos: reply in this thread with 2 or 3. Put a person in the frame for scale, and say which slope or area.
+Photos: post 2 or 3 in this channel. Put a person in the frame for scale, and say which slope or area.
 ```
 
 The fixed labels ("Terrain:", "Ground:", "Radio:", "Next team must know:") are what the skill reads,
@@ -118,7 +123,8 @@ Read through the Slack connector, the bold labels come back wrapped in `*…*`.
 13. Select the two bold labels and press Cmd+B. Do not type asterisks: Workflow Builder posts them as literal characters.
     To add a label in front of an answer that starts a line, place the cursor at the end of the line above. Press Enter, type the label, then press Delete to join the two lines. The editor moves a cursor at the start of a line to after the answer.
 14. Save the step. Read the saved step on the canvas. Confirm that no pre-filled text came back.
-15. Select the workflow name at the top. Set the name to **Mutual Aid Debrief** and the description from the section above. The description has an 80-character limit.
+15. Select the workflow name at the top. Set the name to **Submit Mission Debrief** and the description from the section above. The description has an 80-character limit.
+    The name is the label on the channel button and the sender name on each post.
 16. Select **Finish Up**.
 17. Under "Who can find and use this workflow?", select **Workflow managers only** for testing.
 18. Select **Publish**.
@@ -136,7 +142,7 @@ into those.
 2. Start the workflow from the featured button next to the message box.
 3. Fill in every question. Record the time it takes.
 4. Confirm that the message posts to the test channel.
-5. Reply in the thread with one photo.
+5. Post one photo in the channel.
 6. Widen the permission to one other person. Ask them to submit the form from their phone.
 7. Read both messages. Confirm that every label shows the correct answer.
 
@@ -152,9 +158,13 @@ into those.
 | A workflow manager can feature it from the channel's Workflows tab | **Pass** (2026-12-11) |
 | Started from the link posted in the channel, it posts to that channel | **Pass** (2026-12-11) |
 | The skill reads the posts into `conditions-log.md` | **Pass**, dry run on the test posts (2026-12-11) |
+| End to end, one person: feature it from the doc steps, submit on a phone, process into a test mission folder | **Pass** (2026-12-11). About 3 minutes on the phone with the 13-question form (9:08 to 9:11 in the activity log). No photo came through the thread |
+| Renaming the workflow changes the channel button at once, with no republish | **Pass** (2026-12-11). Posts made before the rename keep the old sender name |
 | A member who is not the workflow's creator can start it | Not tested yet |
 | A Slack guest account (for example a sheriff's coordinator) can start it | Not tested yet. Guests do not need to submit, so either result is fine. Record which. |
 | A member can add the workflow to a new incident channel | Not tested yet. If only workflow managers can, the Duty Officer adds it to each mission channel. |
+
+To time a run, open the workflow, select **Workflow Actions**, then **Activity log**, and open the run. It shows when the run started and when it posted, to the minute.
 
 If the form ever runs over three minutes on a phone, make questions 3, 8, 9 and 10 optional.
 
