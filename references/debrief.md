@@ -57,7 +57,7 @@ untried.
 The form is the strongest candidate: fixed choices are fast after a long day, and
 they make day-over-day comparison automatic. **The build (questions, posted message,
 build steps, test results) is `references/debrief-form.md`.** Add it to each mutual aid
-incident channel and feature it, so the liaison starts it from inside that channel. How to read the posted debriefs is below.
+incident channel by featuring it when the team starts to wrap up (any member can use it from any channel), so the liaison starts it from inside that channel. How to read the posted debriefs is below.
 
 ### Reading a form debrief
 
