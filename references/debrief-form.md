@@ -23,10 +23,31 @@ already works on every phone. Revisit after a real mission.
 ## Where it posts
 
 There is no channel question. The workflow posts to **the channel where it was
-started**. That only works if the liaison starts it from inside the day's incident
-channel: from the featured button next to the message box, or from the channel's
-Workflows tab. Started from the raw link anywhere else (a DM, another channel), the
-debrief lands there instead.
+started**. Two ways to start it from inside the day's incident channel both post to
+that channel (tested 2026-12-11):
+
+- **The featured button.** Featuring the workflow replaces the message box with two
+  buttons: **Mutual Aid Debrief** and **Send a Message**. This is the one to point
+  the liaison at.
+- **The workflow link, posted as a message in the channel.** The link shows no start
+  card. Tapping it opens a Workflow panel; then select **Start Workflow**.
+
+Started from the link anywhere else (a DM, another channel), the debrief should land
+there instead (not tested). Post the link only inside the incident channel.
+
+## Add it to a channel
+
+Do this in each new incident channel. You must be able to use the workflow yourself.
+
+1. Open the incident channel.
+2. Select the **Workflows** tab at the top of the channel.
+3. Select **Feature workflow**.
+4. Search for **Mutual Aid Debrief** and select it.
+5. Select **Feature**.
+6. If Slack says "Not everyone in this channel can find and use this workflow", the permission is still too narrow. Select **Skip** only in a test channel. In a real incident channel, widen the permission first (see "Use it on a mission", step 1).
+7. Select the **Messages** tab. Confirm that the **Mutual Aid Debrief** button shows in place of the message box.
+
+The picker lists only workflows that are not already featured in that channel.
 
 ## The form
 
@@ -128,6 +149,9 @@ into those.
 | Under three minutes on a phone | **Pass**, 1:57 on the 12-question first version (2026-12-11). Not yet re-timed with 13 questions |
 | Revised 13-question form: every label shows the correct answer | **Pass**, desktop (2026-12-11) |
 | Bold labels render as bold | **Pass** after replacing asterisks with Cmd+B (2026-12-11) |
+| A workflow manager can feature it from the channel's Workflows tab | **Pass** (2026-12-11) |
+| Started from the link posted in the channel, it posts to that channel | **Pass** (2026-12-11) |
+| The skill reads the posts into `conditions-log.md` | **Pass**, dry run on the test posts (2026-12-11) |
 | A member who is not the workflow's creator can start it | Not tested yet |
 | A Slack guest account (for example a sheriff's coordinator) can start it | Not tested yet. Guests do not need to submit, so either result is fine. Record which. |
 | A member can add the workflow to a new incident channel | Not tested yet. If only workflow managers can, the Duty Officer adds it to each mission channel. |
@@ -137,10 +161,10 @@ If the form ever runs over three minutes on a phone, make questions 3, 8, 9 and 
 ## Use it on a mission
 
 1. Widen the permission to everyone in the workspace (one time, after the open checks pass).
-2. When you create each incident channel for the mission, add the workflow to the channel and feature it.
+2. When you create each incident channel for the mission, feature the workflow in it (see "Add it to a channel").
 3. In the brief's timeline, keep the line on the hard-stop row: "Liaison posts the team's debrief in Slack before you leave."
 4. The evening before each field day, post a reminder in that day's channel. Name the liaison, and say to start the debrief from the button in that channel.
-5. The next morning, the skill reads the debrief messages and the photo replies, and adds them to `conditions-log.md`.
+5. The next morning, the skill reads the debrief messages and the photo replies, and adds them to `conditions-log.md` (see `references/debrief.md`, "Reading a form debrief").
 
 If an automation creates your incident channels, adding the workflow automatically
 belongs in that automation, not in this form. Raise it only after the form has proved

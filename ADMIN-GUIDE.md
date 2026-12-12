@@ -142,8 +142,10 @@ PDF is never overwritten. Versions are whole numbers only.
 1. Ask Claude to refresh the conditions for the next day.
 2. Read what Claude reports.
 3. If the forecast now leaves the team under-prepared, ask for a new version.
-4. Post the debrief prompt in that day's incident channel.
-5. Name the liaison in the prompt.
+4. Feature the debrief form in that day's incident channel. The steps are in `references/debrief-form.md`, under "Add it to a channel".
+5. Post a reminder in that channel. Name the liaison, and say to start the debrief from the **Mutual Aid Debrief** button.
+
+If the form is not set up, post the text prompt from `references/debrief.md` instead, and name the liaison in it.
 
 **A softer forecast is not news.** Less fog or a degree warmer than the brief does not
 get a new version or a Slack note. The brief errs on the cautious side on purpose, the

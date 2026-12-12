@@ -57,9 +57,32 @@ untried.
 The form is the strongest candidate: fixed choices are fast after a long day, and
 they make day-over-day comparison automatic. **The build (questions, posted message,
 build steps, test results) is `references/debrief-form.md`.** Add it to each mutual aid
-incident channel and feature it, so the liaison starts it from inside that channel. When a debrief arrives as a form message, read its fixed labels (Terrain,
-Ground, Finished, Weather vs brief, Refill water, Radio, Cell, Gear, Road, Next team must know)
-straight into `conditions-log.md`.
+incident channel and feature it, so the liaison starts it from inside that channel. How to read the posted debriefs is below.
+
+### Reading a form debrief
+
+A form debrief is a message from **Mutual Aid Debrief** that starts "Mutual Aid
+Debrief from <name>, <team>". Read every one in the day's incident channel, then:
+
+1. Read its thread for photo replies.
+2. Copy the message as posted into `debriefs/<field day>.md`.
+3. Take the field day from the incident channel's date, not the post time. A debrief posted after midnight on the drive home belongs to the day before.
+4. Source each line with the submitter's first name, the team answer and the field day.
+5. Skip a label that has no answer.
+6. File each label under the conditions log's questions:
+
+| Label | Conditions log question |
+|---|---|
+| Terrain, Ground, Refill water | 1. Ground |
+| Finished | 2. Pace. The form does not ask for hours; take them from the day's check-ins. |
+| Weather vs brief | 3. Weather vs forecast |
+| Gear | 4. Gear |
+| Road, Radio, Cell | 5. ICP and drive |
+| Next team must know | 6. The one thing (quote it) |
+| Thread photos | 7. Photos |
+
+Through the Slack connector the bold labels arrive wrapped in `*…*`. If the form's
+labels change, update this table.
 
 ## Where answers go: the mission's conditions log
 
