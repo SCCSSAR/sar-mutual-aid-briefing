@@ -72,7 +72,7 @@ Measured:
   fail. The PyMuPDF and pdfplumber versions agree on every test case.
 
 Not yet tested:
-- The Slack Workflow Builder debrief form (`references/debrief-form.md`) is a draft.
+- The Slack Workflow Builder debrief form (`references/debrief-form.md`) is built and passed a first phone test (1:57); the second-person and guest checks are still open.
 - Any operating system but macOS, and any road source but Caltrans.
 - Any team but the one that built it.
 
