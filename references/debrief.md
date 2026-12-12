@@ -44,22 +44,21 @@ north faces, no water. 2. ..." and still be parsed.
 
 ## v2 options to explore (lighter for the searcher)
 
-**Workflow Builder needs a paid Slack plan** (Slack offers nonprofit discounts). Verify
-each option in a test channel before relying on it; nothing below has been tried in
-production yet.
+**Workflow Builder needs a paid Slack plan** (Slack offers nonprofit discounts). The
+form below is built and tested by one person; the reaction poll and audio clip are
+untried.
 
 | Option | Searcher effort | What it gives the brief | Open questions |
 |---|---|---|---|
-| **Workflow Builder form** behind a link pinned (or bookmarked) in each incident channel. Mostly multiple-choice: snow (none / crunchy / slush / ice), pace (all / most / half / less of assignment), weather vs forecast (colder / as forecast / warmer), plus 2 short text fields (gear, one thing to know). Posts the answers to the channel. | One tap to open, ~1 minute of taps on a phone | Structured answers that read the same every day, so trends across days are easy to see | Does a form step accept photo uploads, or do photos stay in the thread? Can one workflow be reused across private incident channels? Can it also add a row to a Google Sheet for a running log? |
+| **Workflow Builder form** behind a link pinned (or bookmarked) in each incident channel. Mostly multiple-choice: terrain, ground (dry / muddy / water / snow types), pace (all / most / half / less of assignment), weather vs forecast (colder / as forecast / warmer), plus 2 short text fields (gear, one thing to know). Posts the answers to the channel. | One tap to open, 1:57 on a phone in the first test | Structured answers that read the same every day, so trends across days are easy to see | Answered: one workflow posts to whichever channel it is started in, so it reuses across incident channels. Slack has a File upload question, but photos stay in the thread for now. Still open: who can add it to a new channel, and whether a guest account can start it. |
 | **Reaction poll**: the liaison reacts to a pinned message with set emoji (e.g. ❄️ crunchy, 💧 slush, 🧊 ice) | Seconds | Two or three coarse signals | Too coarse alone; good as a supplement |
 | **Audio clip** in the thread: a 60-second voice note from the liaison | Lowest for the speaker | Rich detail | Whether Slack transcribes clips on this plan is unconfirmed. Without a transcript the skill can't read it |
 
 The form is the strongest candidate: fixed choices are fast after a long day, and
-they make day-over-day comparison automatic. **The full draft (questions, posted
-message, build steps, test plan) is `references/debrief-form.md`.** Build it once,
-test it in a private test channel, then bookmark its link in each mutual aid incident
-channel. When a debrief arrives as a form message, read its fixed labels (Travel,
-Snow, Finished, Weather vs brief, Water, Comms, Gear, Road, Next team must know)
+they make day-over-day comparison automatic. **The build (questions, posted message,
+build steps, test results) is `references/debrief-form.md`.** Add it to each mutual aid
+incident channel and feature it, so the liaison starts it from inside that channel. When a debrief arrives as a form message, read its fixed labels (Terrain,
+Ground, Finished, Weather vs brief, Refill water, Radio, Cell, Gear, Road, Next team must know)
 straight into `conditions-log.md`.
 
 ## Where answers go: the mission's conditions log

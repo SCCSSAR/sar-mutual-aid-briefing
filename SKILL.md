@@ -52,7 +52,7 @@ last debrief.
 | `references/drive-sync.md` | Where missions live on Drive; pull, push, and never overwrite. |
 | `references/writing-guide.md` | Section-by-section content rules, privacy, versions. |
 | `references/debrief.md` | When and how to ask returning teams, the v1 Slack prompt, v2 options. |
-| `references/debrief-form.md` | The Workflow Builder debrief form: questions, posted message, build steps, test plan. Draft until a Duty Officer builds and tests it. |
+| `references/debrief-form.md` | The Workflow Builder debrief form: questions, posted message, build steps, test results. Built and tested by one person; second-person and guest checks open. |
 | `assets/example-mission.json` | A fictional mission in the layout of a real v2 brief. Layout only. |
 | `assets/logo-placeholder.png` | Default logo. Set `logo` in mission.json to use your team's. |
 

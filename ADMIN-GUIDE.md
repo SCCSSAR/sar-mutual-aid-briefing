@@ -159,8 +159,9 @@ Claude reads the replies and photos, saves them to `debriefs/`, and adds the fac
 `conditions-log.md` with a source on each line.
 
 The debrief prompt and its timing are in `references/debrief.md`. A Workflow Builder
-form that makes the debrief faster for a tired liaison is drafted in
-`references/debrief-form.md`. It is not built or tested yet.
+form that makes the debrief faster for a tired liaison is in
+`references/debrief-form.md`. It is built and passed a first phone test (1:57). Have a
+second person and any guest accounts try it before you open it to the whole team.
 
 ### Close out
 
