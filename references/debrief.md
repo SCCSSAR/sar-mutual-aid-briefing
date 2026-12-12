@@ -50,7 +50,7 @@ untried.
 
 | Option | Searcher effort | What it gives the brief | Open questions |
 |---|---|---|---|
-| **Workflow Builder form** behind a link pinned (or bookmarked) in each incident channel. Mostly multiple-choice: terrain, ground (dry / muddy / water / snow types), pace (all / most / half / less of assignment), weather vs forecast (colder / as forecast / warmer), plus 2 short text fields (gear, one thing to know). Posts the answers to the channel. | One tap to open, 1:57 on a phone in the first test | Structured answers that read the same every day, so trends across days are easy to see | Answered: one workflow posts to whichever channel it is started in, so it reuses across incident channels. Photos are posted in the channel, not uploaded in the form; question 13's hint asks for them. Still open: who can add it to a new channel, and whether a guest account can start it. |
+| **Workflow Builder form** behind a link pinned (or bookmarked) in each incident channel. Mostly multiple-choice: terrain, ground (dry / muddy / water / snow types), pace (all / most / half / less of assignment), weather vs forecast (colder / as forecast / warmer), plus 2 short text fields (gear, one thing to know). Posts the answers to the channel. | One tap to open, 1:57 on a phone in the first test | Structured answers that read the same every day, so trends across days are easy to see | Answered: one workflow posts to whichever channel it is started in, so it reuses across incident channels. Photos are posted in the channel, not uploaded in the form; the post's last line asks for them, in bold, with an @mention of the liaison. Question 1 is a required checkbox confirming that the answers post to the channel. Still open: who can add it to a new channel, and whether a guest account can start it. |
 | **Reaction poll**: the liaison reacts to a pinned message with set emoji (e.g. ❄️ crunchy, 💧 slush, 🧊 ice) | Seconds | Two or three coarse signals | Too coarse alone; good as a supplement |
 | **Audio clip** in the thread: a 60-second voice note from the liaison | Lowest for the speaker | Rich detail | Whether Slack transcribes clips on this plan is unconfirmed. Without a transcript the skill can't read it |
 
@@ -67,7 +67,7 @@ Find it by that first line, not by the sender. The sender is the workflow's name
 every one in the day's incident channel, then:
 
 1. Read the photos posted that field day, in the channel or in the debrief's thread. If there are none, tell the Duty Officer so they can ask the liaison.
-2. Copy the message as posted into `debriefs/<field day>.md`.
+2. Copy the message as posted into `debriefs/<field day>.md`. Copy answers as plain text. A typed answer can carry Slack formatting, such as `_italic_`.
 3. Take the field day from the incident channel's date, not the post time. A debrief posted after midnight on the drive home belongs to the day before. If the channel name has no date, use the post date and say so in the debriefs file.
 4. Source each line with the submitter's first name, the team answer and the field day.
 5. Skip a label that has no answer.
