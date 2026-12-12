@@ -96,7 +96,7 @@ Decisions a person made, not the model:
 - A softer forecast that was updated after the brief is not news: no new version, no Slack note.
   Over-prepared beats a stream of corrections that may reverse.
 - Cut context the reader can't act on: keep the fact, drop the throat-clearing and story-telling.
-- A SAR vehicle only holds 4 searchers. Five or more means two trucks, driven as a caravan.
+- A truck carries 5 searchers at most, and 4 is the rule of thumb. More than 5 means two trucks, driven as a caravan.
 - Doc versions are whole numbers, and a shared brief is never overwritten.
 - The debrief happens at the ICP before the drive home, not at home after a 19-hour day.
 - Briefs go out as files only, and the subject's name is never recorded.
