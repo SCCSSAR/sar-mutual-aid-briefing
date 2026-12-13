@@ -18,8 +18,8 @@ the best intel came from on earlier mutual aid searches, and no dropdown capture
 
 Photos go in the channel, not the form. The skill already reads photos from the whole
 incident channel, so the post only has to ask for them. Its last line does: **Photos:**
-in bold, then an @mention of the liaison, asking for 2 or 3 now. That reaches them right
-after they submit, in the channel where the photos go. A hint under question 14 asked
+in bold, then an @mention of the liaison, asking for 2 or 3 in the channel. That reaches them right
+after they submit, in the channel where the photos go. A hint under the last question asked
 first, and the second-person test (2026-12-11) showed nobody reads hint text. A File
 upload question was left out on purpose: it adds a question, and nobody has checked how
 an uploaded photo shows up in the posted message.
@@ -81,19 +81,29 @@ Every answer posts as an ordinary message in the channel, where everyone in it c
 | 2 | Your team or assignment | Short answer, hint "For example: Team 3, Division B." | | No |
 | 3 | Toughest terrain you hit | Dropdown | Trail / Open cross-country / Brush / Thick brush or deadfall / Boulders or rock | Yes |
 | 4 | Steepness | Radio Buttons | Gentle / Moderate / Steep (Type 1) | Yes |
-| 5 | Worst ground conditions | Dropdown | Dry / Muddy / Water / Patchy snow / Crunchy snow / Slush / Icy / Postholing | Yes |
-| 6 | Snow/water depth | Dropdown | None / Under 2 in. / 2 to 6 in. / 6 to 12 in. / Over 12 in. | Yes |
+| 5 | Ground conditions you hit (pick all) | Checkboxes | Dry / Muddy / Water / Patchy snow / Crunchy snow / Slush / Icy / Postholing / Snow hiding brush or holes | Yes |
+| 6 | Snow/water depth | Dropdown | None / Under 2 in. / 2 to 6 in. / 6 to 12 in. / Over 12 in. / Unknown (snow over brush) | Yes |
 | 7 | How much of your assignment did you finish? | Radio Buttons | All of it / Most / About half / Less than half | Yes |
 | 8 | Weather compared with the brief | Radio Buttons | Colder / As briefed / Warmer | Yes |
 | 9 | Water sources to refill from | Radio Buttons | None / Some / Plenty | Yes |
 | 10 | Radio reception in the field | Radio Buttons | Good / Spotty or poor | Yes |
 | 11 | Cell coverage in the field | Radio Buttons | None / On ridges / Most places | Yes |
-| 12 | Gear: what mattered, what you carried for nothing, what you wished you had | Paragraph | | No |
-| 13 | Road and drive: fog, ice, water, debris, closures, delays | Short answer | | No |
-| 14 | The one thing the next team must know | Paragraph, hint "What do you wish you had known before going out?" | | Yes |
+| 12 | Carriers with any signal | Checkboxes | Verizon / AT&T / T-Mobile / Other | No |
+| 13 | Gear: what mattered, what you carried for nothing, what you wished you had | Paragraph | | No |
+| 14 | Road and drive: fog, ice, water, debris, closures, delays | Short answer | | No |
+| 15 | The one thing the next team must know | Paragraph, hint "What do you wish you had known before going out?" | | Yes |
 
-Use **Radio Buttons** for every one-pick question. Workflow Builder's "Multiple choice"
-type lets a person pick more than one, and "Steep, Gentle" helps nobody.
+Use **Radio Buttons** for every one-pick question, and **Checkboxes** for the two
+pick-all questions (5 and 12). Both show every choice on the phone, one tap each.
+Workflow Builder's "Multiple choice" type also allows several picks but hides them in a
+dropdown, and a one-pick question that allows several helps nobody: "Steep, Gentle".
+
+Ground is pick-all because a team rarely meets one condition all day: ice in the shade,
+slush in the sun. "Snow hiding brush or holes", with the depth "Unknown (snow over
+brush)", covers ground where nobody can see how deep it is and every step risks an
+ankle. Carriers is optional and pick-all because coverage depends on the carrier: on one
+field day a searcher had patchy signal on one carrier where others had none on another,
+and a single "Cell: None" hid it. [Field team, 2026-12-12 form feedback]
 
 Times (roll, arrive, leave, home safe) are not on the form: teams already post them as
 Slack check-ins, and the skill reads them there.
@@ -108,20 +118,27 @@ press Cmd+B (Ctrl+B on Windows); toggling bold before you type does not stick.
 ```
 **Mutual Aid Debrief** from {Person who used this workflow}, {Your team or assignment}
 Terrain: {Toughest terrain you hit}, {Steepness}
-Ground: {Worst ground conditions}, {Snow/water depth}
+Ground: {Ground conditions you hit (pick all)}  |  Depth: {Snow/water depth}
 Finished: {How much of your assignment did you finish?}
 Weather vs brief: {Weather compared with the brief}
 Refill water: {Water sources to refill from}
-Radio: {Radio reception in the field}  |  Cell: {Cell coverage in the field}
+Radio: {Radio reception in the field}  |  Cell: {Cell coverage in the field}  |  Carrier: {Carriers with any signal}
 Gear: {Gear: ...}
 Road: {Road and drive: ...}
 **Next team must know:** {The one thing the next team must know}
-**Photos:** {Person who used this workflow}, post 2 or 3 here now. Put a person in the frame for scale, and say which slope or area.
+**Photos:** {Person who used this workflow}, post 2 or 3 in this channel for the debrief. Ideally a picture with a person or object in the frame for scale, and say which slope or area.
 ```
 
 The fixed labels ("Terrain:", "Ground:", "Radio:", "Next team must know:") are what the skill reads,
 so keep them exact. An optional answer left blank shows as an empty label; that's fine.
 Read through the Slack connector, the bold labels come back wrapped in `*…*`.
+A pick-all answer posts its choices joined by commas: `Ground: Icy, Postholing  |  Depth: 2 to 6 in.`
+
+If you later change a question's type (for example Dropdown to Checkboxes), its variable
+in the message turns red and the step shows **Needs attention**. Select the variable,
+then **Update this variable**. Every edit stays a draft until you select **Publish
+Changes**; the workflow link does not change, so bookmarks and the featured button keep
+working.
 
 ## Build it
 
@@ -130,8 +147,8 @@ Read through the Slack connector, the bold labels come back wrapped in `*…*`.
 3. Select **From a link in Slack** as the trigger.
 4. Add the step **Collect info in a form**.
 5. Enter the form title from the section above.
-6. Add questions 1 to 14 from the table, in that order. For each question, set the type, the choices and the required setting. Press Enter in a choice field to add the next choice. "Make this required" is ticked by default, so untick it for questions 2, 12 and 13.
-7. Select **Preview form**. Confirm the 14 questions, their types and their required settings.
+6. Add questions 1 to 15 from the table, in that order. For each question, set the type, the choices and the required setting. Press Enter in a choice field to add the next choice. "Make this required" is ticked by default, so untick it for questions 2, 12, 13 and 14.
+7. Select **Preview form**. Confirm the 15 questions, their types and their required settings.
 8. Save the form step. Do not pick the suggested List, Google Sheets or Channel Message step.
 9. Select **Add Step**, then **Send a message to a channel**.
 10. Set the channel to **Channel where the workflow was used**.
@@ -172,6 +189,7 @@ into those.
 | Every label shows the correct answer | **Pass**, desktop and phone (2026-12-11) |
 | Under three minutes on a phone | **Pass**, 1:57 on the 12-question first version (2026-12-11). Not yet re-timed with 13 questions |
 | Revised 13-question form: every label shows the correct answer | **Pass**, desktop (2026-12-11) |
+| 15-question form (pick-all ground, unknown depth, carriers): every label shows the correct answer | **Pass**, desktop (2026-12-12): `Ground: Icy, Postholing, Snow hiding brush or holes  \|  Depth: Unknown (snow over brush)` and `Carrier: Verizon, T-Mobile`. Not yet timed on a phone |
 | Bold labels render as bold | **Pass** after replacing asterisks with Cmd+B (2026-12-11) |
 | A workflow manager can feature it from the channel's Workflows tab | **Pass** (2026-12-11) |
 | Feature or bookmark it from the Slack phone app | **Not found** (2026-12-11). Use a computer. From a phone, post the workflow link in the channel instead |
@@ -183,6 +201,7 @@ into those.
 | A responder knows the answers are public before submitting | **Fail** with hint text only (2026-12-11): the second-person tester missed both hints. Fixed by a required "I understand" checkbox as question 1 |
 | Consent checkbox: a responder submits with it, and it stays out of the post | **Pass** (2026-12-11), second-person run. About 4 minutes (10:04 to 10:08 in the activity log) with real typed answers in three text fields |
 | The skill finds a photo posted in the channel that day | **Pass** (2026-12-11). The only photo was posted by a different person before the debrief, so it was logged under the field day, not the responder. A responder posting photos after submitting is still untested |
+| A responder understands the photo request | **Reworded** (2026-12-12) after the first real debrief: the submitter read "post 2 or 3 here now" as a form question they had missed. The ask now says where ("in this channel for the debrief") and softens the scale rule ("Ideally … a person or object"). Desktop post **Pass** (2026-12-12); not yet seen by a responder |
 | A responder sees the photo request | **Fail** as a hint under the last question (2026-12-11): missed on desktop. Moved to the post's last line, bold, with an @mention: **Pass** on desktop (2026-12-11), "seemed obvious". About 3 minutes. Whether the mention notifies someone else, and the phone view, are untested |
 | A member who is not the workflow's creator can start it | Not tested yet |
 | A Slack guest account (for example a sheriff's coordinator) can start it | Not tested yet. Guests do not need to submit, so either result is fine. Record which. |
