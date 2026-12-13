@@ -71,7 +71,7 @@ The Feature Workflow search lists only workflows that are not already featured i
 
 Title: **Mutual Aid Debrief**. The workflow itself is named **Submit Mission Debrief**, because the featured button shows the workflow's name. Workflow Builder's form step has no description field;
 the workflow's own description (on the start card) carries it instead:
-*Answers post to this channel for everyone to read. 14 taps, about 3 minutes.*
+*Answers post to this channel for everyone to read. 15 taps, about 3 minutes.*
 
 Every answer posts as an ordinary message in the channel, where everyone in it can read it, guests included. The start card says so, and question 1 is a required "I understand" checkbox, so a responder cannot submit without reading it. Hint text alone was not enough: in the second-person test the responder missed two hints and only learned from the post that everyone could read it.
 
