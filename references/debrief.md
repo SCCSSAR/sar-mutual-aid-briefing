@@ -36,7 +36,7 @@ Everyone: add photos and one-liners below anytime.
 4. Gear: what mattered, what you carried for nothing, what you wished you had
 5. ICP and drive: food, water, comms (cell/Starlink/radio channel), road, fog/ice, times (left ICP, home)
 6. The one thing the next team must know
-7. Photos: 2 or 3, with a person in frame for scale. Say which slope or area.
+7. Photos: 2 or 3, ideally with a person or object in frame for scale. Say which slope or area.
 ```
 
 Seven numbered questions, so a reply can be "1. steep burn scar, 4 in. crunchy on
@@ -75,18 +75,20 @@ every one in the day's incident channel, then:
 
 | Label | Conditions log question |
 |---|---|
-| Terrain, Ground, Refill water | 1. Ground |
+| Terrain, Ground, Depth, Refill water | 1. Ground |
 | Finished | 2. Pace. The form does not ask for hours; take them from the day's check-ins. |
 | Weather vs brief | 3. Weather vs forecast |
 | Gear | 4. Gear |
-| Road, Radio, Cell | 5. ICP and drive |
+| Road, Radio, Cell, Carrier | 5. ICP and drive |
 | Next team must know | 6. The one thing (quote it) |
 | Photos posted in the channel or thread | 7. Photos |
 
 7. Tell the Duty Officer about anything that needs action, not only a log line: a vehicle problem (for Logistics), gear the next brief should add, or a new hazard. Write the same list in the mission's `CHANGELOG.md` entry.
 
-Through the Slack connector the bold labels arrive wrapped in `*…*`. If the form's
-labels change, update this table.
+Through the Slack connector the bold labels arrive wrapped in `*…*`. Ground and
+Carrier can list several answers, separated by commas; log each one. Posts made before
+2026-12-12 read `Ground: <worst>, <depth>` with no Depth label and no Carrier. If the
+form's labels change, update this table.
 
 ## Where answers go: the mission's conditions log
 
