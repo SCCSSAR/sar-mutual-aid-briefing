@@ -12,6 +12,8 @@ goes where. The Duty Officer reviews, applies judgement and approves the brief.
 
 - **Duty Officers:** start with [ADMIN-GUIDE.md](ADMIN-GUIDE.md).
 - **Claude:** [SKILL.md](SKILL.md) is the entry point.
+- **To see what it makes:** [examples/sample-briefing.pdf](examples/sample-briefing.pdf) is a
+  sample brief for a made-up mission, built from [examples/sample/](examples/sample/).
 
 On its first real mission, a multi-day mutual aid search in December 2026, a fresh run
 built a usable day's brief from an empty folder in about 6 minutes. The review is

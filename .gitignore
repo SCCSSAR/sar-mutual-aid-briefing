@@ -14,3 +14,9 @@ conditions-log.md
 *.jpg
 *.jpeg
 *.heic
+
+# The one exception: a fictional sample mission. Every name, place and number in it is
+# made up; faces are pixelated and photo metadata stripped.
+!examples/sample/photos/
+!examples/sample/photos/*.jpg
+!examples/sample-briefing.pdf
