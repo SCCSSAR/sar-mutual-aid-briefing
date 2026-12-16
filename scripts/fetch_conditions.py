@@ -29,6 +29,7 @@ import pathlib
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 # NWS asks every caller to identify itself with contact details. Set SAR_BRIEFING_CONTACT
@@ -37,13 +38,37 @@ UA_NWS = f"sar-mutual-aid-briefing (contact: {os.environ.get('SAR_BRIEFING_CONTA
 UA_WEB = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Safari/605.1.15"
 
 
+# Every host this script reads. Some URLs come from NWS responses, so check each one,
+# and each redirect, before fetching: urllib would otherwise follow any scheme,
+# file:// included, and what it reads is saved to sources/.
+ALLOWED_HOSTS = {"api.weather.gov", "roads.dot.ca.gov", "router.project-osrm.org"}
+
+
+def check_url(url):
+    u = urllib.parse.urlsplit(url)
+    if u.scheme != "https" or u.hostname not in ALLOWED_HOSTS:
+        raise ValueError(f"refusing to fetch {url!r}: https to {', '.join(sorted(ALLOWED_HOSTS))} only")
+
+
+class _AllowlistRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        check_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_OPENER = urllib.request.build_opener(_AllowlistRedirect)
+
+
 def get(url, ua=UA_NWS, accept="application/geo+json", tries=3):
+    check_url(url)
     last = None
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": accept})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with _OPENER.open(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
+        except ValueError:  # a redirect off the allowlist; retrying cannot fix it
+            raise
         except Exception as e:  # Caltrans resets connections; NWS 500s now and then
             last = e
             time.sleep(2 * (i + 1))
