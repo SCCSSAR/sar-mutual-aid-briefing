@@ -1,7 +1,7 @@
 # Writing the briefing
 
 What goes on the page, section by section, and why. Built from a SAR Duty Officer's edits on the
-briefings for a December 2026 mutual aid search (v1 draft through v2).
+briefings for a December 2026 mutual aid search (v1 draft through v7 and the close-out).
 Team-specific values (team name, meet point, member numbers) come from
 `references/team.md`; examples below say "the meet point" where the original named it. Every rule below came
 from a specific correction; the bracketed note says which, so a later session can
@@ -22,12 +22,23 @@ before and glance at it in the truck. So:
 - **Say what's different today, loudly.** Anything a reader would get wrong by
   assuming it's like yesterday gets a yellow highlight (`<span class="hl">`).
   Example: Sunday needed both trucks because two members lodging at staging ride
-  home with the team; at 3 AM a reader assumes one truck. [Duty Officer, 12-11]
+  home with the team; at 3 AM a reader assumes one truck. [Duty Officer, 12-11] A
+  fact the reader needs but does not act on stays plain or bold, even when it is
+  new. [12-17: highlights removed from a confirmed radios line and "No new snow or
+  rain since Dec 13"]
+- **Write action items as what to do, STE-tight.** "Radios were in the truck: one
+  each" became "Pack 5 radios, extra batteries." Space on the page is the limit.
+  [Duty Officer, 12-16]
+- **Label inference as inference.** A line you reasoned to, not one a source states,
+  says so ("Melt possible"). Drop the label once a team confirms it. [12-14, 12-17]
 - **Write a per-day line where the days differ, a shared line where they don't.**
   Who rides up together, who lodges, who meets the team at the ICP, how many
   trucks. Check each day's line against that day's roster, not the other day's.
   [v2: Saturday's line wrongly said lodgers would "meet you at the ICP" when they
-  rode up from the meet point with the team.]
+  rode up from the meet point with the team.] Trucks, radios and lodging are
+  per-day facts in `vars`: confirm each with Logistics, and never carry one over
+  from the day before. [12-13: the brief said both trucks while one sat at the ICP
+  with the radios]
 - **House style**: bottom line first, no em dashes, specific figures, every number
   with its unit, 24-hour times. Plain words; no "leverage", "robust", "seamless".
 
@@ -56,10 +67,15 @@ weather margin (fog, ice). The first mission moved from 0315/0330 to 0245/0300 f
 ## Weather
 
 Four numbers in boxes: briefing, midday, hard stop, valley. Then sky, then ground
-(snow depth, crust vs slush and when it turns), then the bold line **"Check the
-forecast <night before> night before you pack; forecasts change"** with the
-weather.gov search term. Close with the source and issue date. [Duty Officer liked that
-sources are cited.]
+(snow depth, crust vs slush and when it turns), then new precipitation of any form
+since the last field day ("No new snow or rain since Dec 13"): it changes
+searchability and PoD, so every brief states it. [Duty Officer, 12-16] Then the bold line
+**"Check the forecast <night before> night before you pack; forecasts change"**
+with the weather.gov search term.
+
+Cite a source only when the reader needs it to trust the line: the forecast's issue
+date, a Caltrans advisory. Drop it where a reliable source is implied or adds
+nothing. [Duty Officer, 12-16: struck a snow-sensor citation and "(park ranger)"]
 
 `fetch_conditions.py` gives the hourly temps at the briefing's clock times. Re-pull
 the night before a day goes out; the forecaster discussion can reverse a fog call
@@ -82,7 +98,9 @@ Standard bullets, kept short:
   [Duty Officer, 12-09; seat count 12-11]
 - The truck: what's aboard (radios, inflator, jump starter), fuel card in each glove
   box, chains and chain controls with source and date. Keep it to what the reader
-  uses; "normally the UAS team's truck, newer, excellent lights" was cut. [v2]
+  uses; "normally the UAS team's truck, newer, excellent lights" was cut. [v2] Say
+  where trucks and gear are, never how to operate a truck: that is SOP and training.
+  [Duty Officer, 12-14: cut a battery-switch line]
 - Rotate drivers; the front passenger stays awake.
 
 ## Conditions in the field
@@ -115,7 +133,10 @@ Title: **"FIRST SEARCH, OR FIRST MUTUAL AID SEARCH?"** Then, in one paragraph:
   Do not label members "tenured" or rank them. [v2, Duty Officer struck it]
 - Food at the ICP and in the field. Radio channel last used, "confirm at briefing".
   Sleep: "you're up around <time>; get to bed early the night before." Check in on
-  Slack when you roll, arrive, leave, get home.
+  Slack when you roll, arrive, leave, get home. **"Any change to people or trucks:
+  call the Duty Officer."** A Slack thread post is not a call. [Duty Officer, 12-13:
+  a truck held over at the ICP never reached Overhead, and the next team drove down
+  with no radios]
 - **Subject**: the description the requesting agency gave (age, sex, height, weight,
   hair, eyes, missing since). **Never the subject's name.**
 - **Map**: on mutual aid the host county hands out the CalTopo map on scene; teams
